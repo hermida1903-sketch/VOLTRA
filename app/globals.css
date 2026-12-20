@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{color-scheme:dark;--bg:#050608;--panel:#0a0d13;--panel2:#0d121b;--line:#1b2430;--muted:#788594;--cyan:#a3f7ff;--white:#edf5f8}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--bg);color:var(--white);font-family:'Space Grotesk',sans-serif}
+body{background-image:radial-gradient(ellipse at 72% -20%,rgba(25,91,112,.16),transparent 42%)}
+button{font:inherit}
+.mono{font-family:'DM Mono',monospace}
+.panel{background:linear-gradient(145deg,rgba(13,18,27,.96),rgba(8,11,16,.98));border:1px solid var(--line);border-radius:13px}
+.muted{color:var(--muted)}
+.cyan{color:var(--cyan)}
+.grid-bg{background-image:linear-gradient(rgba(163,247,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(163,247,255,.035) 1px,transparent 1px);background-size:34px 34px}
