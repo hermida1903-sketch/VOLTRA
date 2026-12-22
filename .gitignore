@@ -1,0 +1,21 @@
+node_modules/
+.next/
+.env*
+!.env.example
+out/
+*.log
+
+# Local reference prototypes and checkpoint archives
+/checkpoints/
+/public/axiom/
+/public/fomo/
+/public/hero-cinema/
+/public/hero-memes/
+/app/axiom.css
+/app/cinematic-hero.jsx
+/app/cinematic-hero.module.css
+/app/fomo.css
+/app/fomo.jsx
+/app/landing.jsx
+/app/orbit.jsx
+/voltra-proyecto.zip
